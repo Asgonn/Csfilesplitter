@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Allow sharing split files from filesDir/splits/ -->
+    <files-path name="splits" path="splits/" />
+    <!-- Allow sharing export ZIPs and samples from cache directories -->
+    <cache-path name="exports" path="exports/" />
+    <cache-path name="samples" path="samples/" />
+</paths>

@@ -1,0 +1,6 @@
+{
+  "name": "CS File Splitter",
+  "description": "Divida facilmente arquivos .cs (C#) grandes em arquivos menores por tamanho ou número de partes, preservando as linhas intactas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
